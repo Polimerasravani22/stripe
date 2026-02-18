@@ -1,0 +1,121 @@
+body{
+    background: linear-gradient(
+    to left,
+    rgba(142, 45, 226, 0.4),
+    rgba(255, 255, 255, 0.8)
+);
+h1 {
+    padding:30px 0;
+}
+.stat-box:hover {
+  opacity: 1;
+  color: #6c757d;
+}
+.stats-section {
+  
+  padding: 30px 0;
+}
+.stat-box {
+  padding: 25px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+.stat-box.active {
+  opacity: 1;
+  font-weight: 600;
+  color:gray;
+  box-shadow: 0 10px 30px rgba(111, 66, 193, 0.2);
+}
+
+}
+ .stat-number {
+            font-size: 40px;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+ .stat-text {
+            font-size: 16px;
+            color: #6c757d;
+        }
+
+.network {
+  position: relative;
+  height: 100vh;
+  background: #0b1b3f;
+  background-image: radial-gradient(
+    rgba(124, 58, 237, 0.15) 1px,
+    transparent 1px
+  );
+  background-size: 20px 20px;
+}
+
+/* Boxes */
+.box, .pill {
+  position: absolute;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #5b3df5, #7c3aed);
+  color: white;
+  border-radius: 8px;
+}
+
+
+.erp { top: 8%; left: 20%; transform: translateX(-50%); }
+.crm { top: 8%; left: 30%; transform: translateX(-50%); }
+.sub { top: 8%; left: 50%; transform: translateX(-50%); }
+.bill { top: 8%; left: 70%; transform: translateX(-50%); }
+.sys { top: 8%; left: 90%; transform: translateX(-50%); }
+.sdk { top: 25%; left: 25%; transform: translateX(-50%); }
+.app { top: 52%; left: 30%; transform: translateX(-50%); }
+.event { top: 25%; left: 40%; transform: translateX(-50%); }
+
+.stripe { top: 40%; left: 50%; transform: translate(-50%, -50%); }
+
+.pipeline { top: 52%; left: 75%; transform: translateX(-50%); }
+
+.orchestration { top: 75%; left: 50%; transform: translateX(-50%); }
+
+.psp-row {
+  position: absolute;
+  top: 85%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+  
+}
+.psp{
+    top: 100%;
+    color: azure;
+    background-color: #5b3df5;
+}
+
+.auto-text {
+  opacity: 0;
+  animation: fadeLoop 4s infinite;
+}
+
+.auto-text:nth-child(1) {
+  animation-delay: 0s;
+}
+.auto-text:nth-child(2) {
+  animation-delay: 1s;
+}
+.auto-text:nth-child(3) {
+  animation-delay: 2s;
+}
+
+@keyframes fadeLoop {
+  0% { opacity: 0; }
+  20% { opacity: 1; }
+  40% { opacity: 0; }
+  50% { opacity: 1; }
+  60% { opacity: 0; }
+  80% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+
+
